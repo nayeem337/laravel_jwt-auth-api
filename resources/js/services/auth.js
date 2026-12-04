@@ -1,4 +1,3 @@
-
 import api from './api';
 
 const TOKEN_KEY = 'access_token';
